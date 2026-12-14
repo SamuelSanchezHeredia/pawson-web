@@ -40,7 +40,7 @@ Después visita <http://localhost:8000>.
 
 El workflow de GitHub Actions de `.github/workflows/pages.yml` publica el sitio al hacer push a `main`. También se puede iniciar manualmente desde la pestaña **Actions**.
 
-En la configuración del repositorio, selecciona **Settings → Pages → Build and deployment → Source: GitHub Actions**. Una vez completada la ejecución del workflow, el sitio estará disponible en el enlace de arriba.
+La primera vez, selecciona **Settings → Pages → Build and deployment → Source: GitHub Actions**. Después, cada push a `main` inicia la publicación automáticamente. Cuando el workflow termine correctamente, el sitio estará disponible en el enlace de arriba.
 
 ## Estructura
 
