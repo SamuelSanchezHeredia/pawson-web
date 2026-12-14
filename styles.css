@@ -1,0 +1,1469 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  list-style-type: none;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Estilo general */
+html,
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-flow: column nowrap;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --text-shadow: 1px 1px 5px black;
+}
+
+header,
+main,
+footer {
+  overflow: hidden;
+}
+
+strong {
+  font-weight: 500;
+}
+
+body {
+  /* establecemos la fuente por defecto y el alineamiento por defecto */
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+.clearfix::after,
+section:after {
+  content: "";
+  clear: both;
+  display: block;
+}
+
+/*------------------------------------------------------------------------------ HEADER */
+
+.logo {
+  width: 50%;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  color: #241109;
+  font-weight: 700;
+  font-size: clamp(1rem, 0.8rem + 0.6667vw, 1.6rem);
+}
+
+.job {
+  margin-left: 0.5%;
+  font-weight: 300;
+  font-size: clamp(0.4rem, 0.3333rem + 0.2222vw, 0.6rem);
+}
+
+/*------------------------------------------------------------------------------ HEADER */
+
+header {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-content: center;
+  align-items: center;
+  padding: 2rem 2.5rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+header a {
+  color: #241109;
+  font-weight: 300;
+}
+
+.navbar {
+  display: flex;
+  width: 50%;
+  justify-content: space-between;
+}
+
+.navbar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.navbar ul li {
+  display: inline-block;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  text-transform: uppercase;
+  display: inline-block;
+  position: relative;
+  padding: 0.5rem;
+  transition: all 300ms ease-in-out;
+  font-size: clamp(0.8rem, 0.7333rem + 0.2222vw, 1rem);
+}
+
+.navbar ul li a:after {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  background-color: #241109;
+  transform: scale(0);
+  transform-origin: bottom right;
+  transition: transform 600ms ease-in-out;
+}
+
+.navbar ul li a:hover:after {
+  transform: scale(1);
+  transform-origin: bottom left;
+}
+
+/*------------------------------------------------------------------------------ HERO */
+
+.hero {
+  background-image: url(imagenes/fondoHero.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.text-wrapper {
+  position: absolute;
+  top: 35%;
+  right: 5%;
+  color: #241109;
+  width: 30%;
+}
+
+.text-wrapper #top {
+  font-family: "Montserrat", "Helvetica Neue", Helvetica;
+  font-size: clamp(1.5rem, 1.3333rem + 0.5556vw, 2rem);
+  font-weight: 500;
+  text-align: start;
+  line-height: 2.5rem;
+  margin-bottom: 5%;
+}
+
+.text-wrapper #bottom {
+  font-family: "Montserrat", "Helvetica Neue", Helvetica;
+  font-weight: 200;
+  font-size: clamp(0.8rem, 0.7333rem + 0.2222vw, 1rem);
+  text-align: start;
+}
+
+/*------------------------------------------------------------------------------ DEFINITION */
+
+.home {
+  display: flex;
+  justify-content: center;
+  margin-top: 10%;
+}
+
+.home h1,
+.home h1 strong {
+  color: white;
+  text-shadow: var(--text-shadow);
+}
+
+.definition {
+  background-image: url(imagenes/mask.jpg);
+  background-size: cover;
+  background-position: center center;
+  width: 85%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+  color: white;
+  text-shadow: var(--text-shadow);
+  padding: 6% 0;
+  box-shadow: 10px 10px 25px -4px rgba(0, 0, 0, 0.75);
+}
+
+.textDefi {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+}
+
+.definition p {
+  margin: 0 2.5%;
+  width: 30%;
+  margin-top: 3%;
+  line-height: 170%;
+  text-align: justify;
+  font-size: clamp(0.6rem, 0.4667rem + 0.4444vw, 1rem);
+  font-weight: 300;
+}
+
+/*------------------------------------------------------------------------------ ABOUT */
+
+.about {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  margin: 10% 5%;
+}
+
+.fotoMe {
+  background-image: url(imagenes/john-pawson.jpeg);
+  background-size: cover;
+  background-position: center center;
+  width: 30%;
+  padding-bottom: 45%;
+  margin-right: 10%;
+  box-shadow: 25px 25px 0px 0px #24110916;
+}
+
+.textMe {
+  width: 30%;
+  text-align: justify;
+}
+
+.textMe p {
+  margin-top: 10%;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  font-weight: 200;
+  line-height: 1.7rem;
+}
+
+/*------------------------------------------------------------------------------ JOURNEY */
+
+.journey {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  margin: 2.5% 8%;
+}
+
+.fotoShiro {
+  background-image: url(imagenes/ShiroKuramata.webp);
+  background-size: cover;
+  background-position: center center;
+  width: 30%;
+  padding-bottom: 45%;
+  margin-left: 2%;
+  box-shadow: 25px 25px 0px 0px #24110916;
+}
+
+.fotoEton {
+  background-image: url(imagenes/eton.jpg);
+  background-size: cover;
+  background-position: center center;
+  width: 30%;
+  padding-bottom: 45%;
+  margin-left: 5%;
+  box-shadow: 25px 25px 0px 0px #24110916;
+}
+
+.textJourney {
+  width: 40%;
+  text-align: justify;
+}
+
+.textJourney p {
+  margin-top: 10%;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  line-height: 1.7rem;
+  font-weight: 200;
+}
+
+/*------------------------------------------------------------------------------ VIDEO */
+.farm {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  margin: 8% 8%;
+}
+
+.textFarm {
+  width: 50%;
+  background-color: #241109;
+  color: white;
+  padding: 1% 5%;
+  margin-bottom: -15%;
+  z-index: 99;
+  margin-left: -55%;
+  box-shadow: 10px 10px 25px -4px rgba(0, 0, 0, 0.75);
+  outline: 1px solid white;
+  outline-offset: -2rem;
+  position: relative;
+}
+
+.textFarm h1 {
+  background-color: #241109;
+  z-index: 999999;
+  position: absolute;
+  width: 80%;
+}
+
+.textFarm h1 strong {
+  font-weight: 600;
+  color: white;
+}
+
+.textFarm p {
+  margin-top: 5%;
+  text-align: justify;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  line-height: 1.7rem;
+  font-weight: 200;
+  padding: 10%;
+}
+
+video {
+  width: 90%;
+  object-fit: cover;
+  overflow: clip;
+  box-shadow: 25px 25px 0px 0px #24110916;
+  margin-right: -10%;
+}
+
+/*------------------------------------------------------------------------------ WORK */
+
+.work {
+  display: flex;
+  flex-flow: column nowrap;
+  margin: 5% 0;
+}
+
+.galeria {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5%;
+}
+
+.container {
+  overflow: hidden;
+  width: 30%;
+}
+
+.fotoGaleria {
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  padding-bottom: 100%;
+  filter: grayscale(1);
+  transition: all 0.6s ease;
+}
+
+.fotoGaleria::before {
+  content: "";
+  color: white;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 7%;
+  font-family: "Montserrat", "Helvetica Neue";
+  font-size: clamp(0.6rem, 0.4rem + 0.6667vw, 1.2rem);
+  font-weight: 600;
+  z-index: 99;
+  transition: all 0.4s ease-in-out;
+  opacity: 0;
+}
+
+.fotoGaleria:hover::before {
+  content: "";
+  opacity: 1;
+}
+
+.uno:hover::before {
+  content: "West Hollywood EDITION";
+  text-shadow: var(--text-shadow);
+}
+
+.dos:hover::before {
+  content: "St Tropez Houses";
+  text-shadow: var(--text-shadow);
+}
+
+.tres:hover::before {
+  content: "Bastian gallery";
+  text-shadow: var(--text-shadow);
+}
+
+.cuatro:hover::before {
+  content: "Punch Room stairs ";
+  text-shadow: var(--text-shadow);
+}
+
+.cinco:hover::before {
+  content: "Connecting Threads ";
+  text-shadow: var(--text-shadow);
+}
+
+.seis:hover::before {
+  content: "REV Showroom ";
+  text-shadow: var(--text-shadow);
+}
+
+.uno {
+  background-image: url(imagenes/galeria6.jpeg);
+}
+
+.dos {
+  background-image: url(imagenes/galeria1.jpeg);
+}
+
+.tres {
+  background-image: url(imagenes/galeria5.jpeg);
+}
+
+.cuatro {
+  background-image: url(imagenes/galeria4.jpeg);
+}
+
+.cinco {
+  background-image: url(imagenes/galeria3.jpeg);
+}
+
+.seis {
+  background-image: url(imagenes/galeria2.jpeg);
+}
+
+.fotoGaleria:hover {
+  filter: grayscale(0);
+  transition: all 0.6s ease;
+  transform: scale(1.05);
+}
+
+/*------------------------------------------------------------------------------ SPECIALS */
+.specials {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  margin: 8% 0;
+}
+
+.projects {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 5%;
+}
+
+.projects .foto {
+  width: 50%;
+  height: clamp(18.75rem, 5.225rem + 45.0833vw, 35.65625rem);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.projects .unoText {
+  order: 2;
+}
+
+.projects .dosText {
+  order: 3;
+}
+
+.projects .tresText {
+  order: 6;
+}
+
+.projects .unoFoto {
+  background-image: url(imagenes/yate.jpeg);
+  order: 1;
+}
+
+.projects .dosFoto {
+  background-image: url(imagenes/av_imagen.webp);
+  order: 4;
+}
+
+.projects .tresFoto {
+  background-image: url(imagenes/featured-4.jpeg);
+  order: 5;
+}
+
+.projects .text {
+  width: 50%;
+  background-color: #24110916;
+  height: clamp(18.75rem, 5.225rem + 45.0833vw, 35.65625rem);
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-flow: column nowrap;
+  padding: 5%;
+  color: #241109;
+}
+
+.projects .text h2 {
+  text-align: justify;
+  font-size: clamp(0.8rem, 0.5667rem + 0.7778vw, 1.5rem);
+  font-weight: 400;
+  margin-bottom: 7%;
+}
+
+.projects .text p {
+  text-align: justify;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  line-height: 1.7rem;
+  font-weight: 200;
+}
+
+/*------------------------------------------------------------------------------ LIBRO */
+
+.books {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  margin: 5% 0;
+}
+
+.libros {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.fotoLibro1 {
+  width: 22%;
+  padding-bottom: 30%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-image: url(imagenes/libro1.jpeg);
+  position: relative;
+  margin: 0 5%;
+  box-shadow: 25px 25px 0px 0px #24110916;
+}
+
+.fotoLibro2 {
+  width: 25%;
+  padding-bottom: 30%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-image: url(imagenes/libro2.jpg);
+  position: relative;
+  margin: 0 5%;
+  margin-top: 15%;
+  box-shadow: 25px 25px 0px 0px #24110916;
+}
+
+figcaption {
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 99999;
+  padding-bottom: 5%;
+  transition: all 0.2s ease-in-out;
+  opacity: 0;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  position: absolute;
+}
+
+figcaption p,
+figcaption h2 {
+  color: white;
+  text-align: center;
+  font-size: clamp(0.5rem, 0.3333rem + 0.5556vw, 1rem);
+}
+
+figcaption h2 {
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 5%;
+}
+
+figcaption p {
+  font-weight: 200;
+  padding-bottom: 5%;
+}
+
+.fotoLibro2:hover figcaption {
+  transition: all 0.2s ease-in-out;
+  opacity: 1;
+}
+
+.fotoLibro1:hover figcaption {
+  transition: all 0.2s ease-in-out;
+  opacity: 1;
+}
+
+.books input[type="submit"] {
+  width: 40%;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  background: transparent;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 1.5%;
+  font-size: clamp(0.5rem, 0.3333rem + 0.5556vw, 1rem);
+  transition: background 0.3s ease;
+  background: transparent;
+  border: none;
+  color: white;
+  border: 1.5px solid white;
+  box-shadow: inset 0 0 0 0 white;
+  -webkit-transition: ease-out 0.6s;
+  -moz-transition: ease-out 0.6s;
+  transition: ease-out 0.6s;
+}
+
+.books input[type="submit"]:hover {
+  font-weight: 600;
+  background-color: transparent;
+  color: #241109;
+  box-shadow: inset 400px 0 0 0 white;
+}
+
+/*------------------------------------------------------------------------------ FOTON */
+
+.foton {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  margin: 5% 0;
+  background-image: url(imagenes/foton.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.fotonText {
+  width: 80%;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  font-weight: 400;
+  font-size: clamp(1rem, 0.8333rem + 0.5556vw, 1.5rem);
+}
+
+.fotonText p span {
+  font-size: clamp(1.5rem, 1.1667rem + 1.1111vw, 2.5rem);
+}
+
+.fotonText p span strong {
+  font-weight: 600;
+}
+
+.fotonText strong {
+  font-weight: 200;
+}
+
+/*------------------------------------------------------------------------------ CONTACT */
+.numero {
+  position: absolute;
+  left: -4.3%;
+  rotate: 270deg;
+  top: 45%;
+  background-color: #241109;
+  color: white;
+  padding: 1%;
+  position: fixed;
+  transition: all 0.5s ease-in-out;
+  font-size: clamp(0.4rem, 0.2rem + 0.6667vw, 1rem);
+  z-index: 999999999999;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  width: 11%;
+  height: clamp(2rem, 1.6667rem + 1.1111vw, 3rem);
+  align-items: center;
+  box-shadow: 0px 0px 25px -4px rgba(0, 0, 0, 0.75);
+}
+
+.numero::before {
+  margin-right: 5%;
+  width: clamp(0.625rem, 0.4167rem + 0.6944vw, 1.25rem);
+  height: clamp(0.625rem, 0.4167rem + 0.6944vw, 1.25rem);
+  content: url(imagenes/telephone-fill.svg);
+  color: white;
+}
+
+.numero:hover {
+  transform: scale(1.05);
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+}
+
+.contact {
+  margin-top: 5%;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: clamp(1rem, 0.5rem + 1.6667vw, 2.5rem);
+  font-weight: 300;
+}
+
+h1 strong {
+  font-weight: 600;
+  color: #241109;
+}
+
+.elementos::placeholder {
+  color: black;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+}
+
+.textContact {
+  display: flex;
+  flex: 1;
+  padding: 5%;
+  flex-flow: column nowrap;
+  align-items: center;
+  width: 90%;
+}
+
+.textContact form {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  width: 80%;
+  font-family: "Montserrat", "Courier New", monospace;
+}
+
+.textContact form .elementos {
+  width: 100%;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 2%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid black;
+  color: black;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  margin-bottom: 5%;
+}
+
+.textContact form .elementos:focus {
+  outline: none;
+  border-bottom: 2px solid #24110956;
+}
+
+textarea {
+  resize: none;
+}
+
+input[type="submit"] {
+  width: 20%;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  background: transparent;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 1.5%;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  transition: background 0.3s ease;
+  background: transparent;
+  border: none;
+  color: #241109;
+  border: 1.5px solid #241109;
+  box-shadow: inset 0 0 0 0 #241109;
+  -webkit-transition: ease-out 0.6s;
+  -moz-transition: ease-out 0.6s;
+  transition: ease-out 0.6s;
+}
+
+input[type="submit"]:hover {
+  font-weight: 600;
+  background-color: transparent;
+  color: white;
+  box-shadow: inset 400px 0 0 0 #241109;
+}
+
+/*------------------------------------------------------------------------------ SUSCRIBE */
+
+.suscribe {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  margin: 5% 5%;
+  box-shadow: 10px 10px 25px -4px rgba(0, 0, 0, 0.75);
+}
+
+.textSus {
+  width: 60%;
+  background-color: #241109;
+  padding: 5% 2%;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.textSus h1 {
+  color: white;
+}
+
+.textSus h1 strong {
+  font-weight: 600;
+  color: white;
+}
+
+.suscribe .elementos::placeholder {
+  color: white;
+}
+
+.suscribe .elementos {
+  width: 70%;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 2%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid white;
+  color: white;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  margin: 5% 0;
+}
+
+.suscribe .elementos:focus {
+  outline: none;
+  border-bottom: 2px solid white;
+}
+
+.imgSus {
+  background-image: url(imagenes/suscribe.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  width: 40%;
+  padding-bottom: 25%;
+}
+
+.suscribe input[type="submit"] {
+  width: 25%;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  background: transparent;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 1.5%;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  transition: background 0.3s ease;
+  background: transparent;
+  border: none;
+  color: white;
+  border: 1.5px solid white;
+  box-shadow: inset 0 0 0 0 white;
+  -webkit-transition: ease-out 0.6s;
+  -moz-transition: ease-out 0.6s;
+  transition: ease-out 0.6s;
+}
+
+.suscribe input[type="submit"]:hover {
+  font-weight: 600;
+  background-color: transparent;
+  color: #241109;
+  box-shadow: inset 400px 0 0 0 white;
+}
+
+/*------------------------------------------------------------------------------ COUNTER */
+
+.counter_wrapper {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  margin: 5% 0;
+}
+.counter_wrapper .count_box {
+  padding: 5%;
+  margin: 0 5%;
+  border: 2px solid #241109;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+}
+.counter_wrapper .count_box h3 {
+  font-size: clamp(1.5rem, 1.3333rem + 0.5556vw, 2rem);
+  font-weight: 600;
+  color: #241109;
+  -webkit-transition: all 0.5s;
+  -o-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  transition: all 0.5s;
+}
+.counter_wrapper .count_box h4 {
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  font-weight: 300;
+  text-transform: uppercase;
+  color: #241109;
+  padding-top: 10px;
+  -webkit-transition: all 0.5s;
+  -o-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  transition: all 0.5s;
+}
+
+.counter_wrapper .box_center h3,
+.counter_wrapper .box_center h4 {
+  color: #fff;
+  -webkit-transition: all 0.5s;
+  -o-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  transition: all 0.5s;
+}
+
+@media (max-width: 500px) {
+    .counter_wrapper {
+        flex-flow: column nowrap;
+
+      }
+
+      .counter_wrapper .count_box {
+        margin: 5% 0;
+        width: 50%;
+      }
+}
+
+/*------------------------------------------------------------------------------ MAP */
+
+.map {
+  display: flex;
+  flex-flow: column nowrap;
+  margin: 5% 0;
+}
+
+.mapa {
+  overflow: hidden;
+  padding-bottom: 30%;
+  position: relative;
+  height: 0;
+  margin-top: 5%;
+}
+
+.mapa iframe {
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+/*------------------------------------------------------------------------------ FOOTER */
+
+footer {
+  display: flex;
+  flex-flow: column nowrap;
+  background-image: url(imagenes/Plano.png);
+  background-size: cover;
+  background-position: center center;
+  align-items: center;
+  justify-content: center;
+  padding-top: 5%;
+  width: 100%;
+  background-color: #24110911;
+}
+
+footer .logo {
+  justify-content: center;
+}
+
+.zonas {
+  color: #241109;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: start;
+  width: 90%;
+  margin: 5% 0;
+}
+
+.info {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  text-align: justify;
+  padding: 2%;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-weight: 100;
+  width: 30%;
+  align-items: center;
+}
+
+.nosotros a {
+  font-weight: 400;
+  text-align: justify;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+  margin-top: 5%;
+  display: flex;
+  align-items: center;
+  color: #241109;
+}
+
+.nosotros a::after {
+  content: url(imagenes/arrow-right.svg);
+  color: #241109;
+  margin-left: 2%;
+  transition: all 0.5s ease-in-out;
+  transform-origin: bottom right;
+}
+
+.nosotros a:hover::after {
+  transition: all 0.5s ease-in-out;
+  transform: translateX(10px);
+}
+
+.nosotros strong {
+  font-weight: 600;
+  text-align: justify;
+  font-size: clamp(1rem, 0.7333rem + 0.8889vw, 1.8rem);
+  margin-top: 10%;
+}
+
+.aboutUs li {
+  margin: 2rem 0;
+  text-align: start;
+}
+
+.aboutUs li a {
+  color: #241109;
+  font-weight: 300;
+  font-size: clamp(0.7rem, 0.6rem + 0.3333vw, 1rem);
+}
+
+.aboutUs li a:hover {
+  text-decoration: underline;
+}
+
+.info pre {
+  font-weight: 600;
+  text-align: justify;
+  font-size: clamp(1rem, 0.7333rem + 0.8889vw, 1.8rem);
+}
+
+.encuentranos {
+  text-align: center;
+}
+
+.redes {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  margin: 10% 0 30% 0;
+  width: 100%;
+}
+
+.red {
+  background-size: cover;
+  background-position: center center;
+  width: clamp(0.9375rem, 0.8333rem + 0.3472vw, 1.25rem);
+  height: clamp(0.9375rem, 0.8333rem + 0.3472vw, 1.25rem);
+  transition: all 0.2s ease-in-out;
+}
+
+.red:hover {
+  transform: scale(1.1) !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.insta {
+  background-image: url(imagenes/instagram.svg);
+}
+
+.face {
+  background-image: url(imagenes/facebook.svg);
+}
+
+.tw {
+  background-image: url(imagenes/twitter-x.svg);
+}
+
+.link {
+  background-image: url(imagenes/linkedin.svg);
+}
+
+.mail {
+  background-image: url(imagenes/envelope-at.svg);
+}
+
+.pint {
+  background-image: url(imagenes/pinterest.svg);
+}
+
+.subfooter {
+  display: flex;
+  align-items: center;
+  padding: 0.8%;
+  width: 100%;
+  background-color: #241109;
+  justify-content: center;
+}
+
+.subfooter ul {
+  width: 90%;
+  list-style: none;
+  padding: 0;
+  text-align: center;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-weight: 100;
+  top: 0;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+}
+
+.subfooter li {
+  color: white;
+  font-size: clamp(0.5rem, 0.4rem + 0.3333vw, 0.8rem);
+}
+
+.subfooter a {
+  text-decoration: none;
+  color: white;
+}
+
+.subfooter a:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 900px) {
+  .numero {
+    position: static;
+    rotate: 0deg;
+    width: 20%;
+    background-color: #24110948;
+  }
+
+  .numero:hover {
+    background-color: #241109;
+  }
+
+  .hero {
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .text-wrapper {
+    position: static;
+    color: white;
+    width: 70%;
+    text-shadow: var(--text-shadow);
+  }
+
+  #top {
+    text-align: justify !important;
+  }
+
+  .home {
+    display: flex;
+    justify-content: center;
+    margin: 10% 0;
+  }
+
+  .home h1,
+  .home h1 strong {
+    color: white;
+    text-shadow: var(--text-shadow);
+  }
+
+  .textDefi {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .definition p {
+    width: 65%;
+    text-align: justify;
+  }
+
+  .zonas {
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .info {
+    width: 70%;
+  }
+
+  .nosotros {
+    margin-top: 5%;
+    text-align: center;
+  }
+
+  .aboutUs {
+    align-items: center;
+    margin-top: 5%;
+  }
+
+  .aboutUs li {
+    margin: 1rem 0;
+  }
+
+  .mapa {
+    padding-bottom: 50%;
+  }
+
+  .suscribe {
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+
+  .textSus {
+    width: 100%;
+    order: 1;
+  }
+
+  .imgSus {
+    width: 100%;
+    padding-bottom: 70%;
+  }
+
+  .textContact form {
+    width: 100%;
+  }
+
+  .fotoLibro1 {
+    width: 50%;
+    padding-bottom: 60%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url(imagenes/libro1.jpeg);
+    position: relative;
+    margin: 5% 5%;
+  }
+
+  .fotoLibro2 {
+    width: 50%;
+    padding-bottom: 60%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url(imagenes/libro2.jpg);
+    position: relative;
+    margin: 5% 5%;
+  }
+
+  .container {
+    overflow: hidden;
+    width: 50%;
+  }
+
+  .about {
+    flex-flow: column nowrap;
+    align-items: center;
+    margin: 10% 0;
+  }
+
+  .fotoMe {
+    width: 80%;
+    padding-bottom: 100%;
+    margin-bottom: 10%;
+  }
+
+  .textMe {
+    width: 80%;
+    text-align: justify;
+  }
+
+  .journey {
+    flex-flow: column nowrap;
+    margin: 10% 0;
+    overflow: hidden;
+  }
+
+  .fotoShiro {
+    width: 90%;
+    padding-bottom: 55%;
+    margin-left: 39%;
+    background-position: center 5%;
+    order: 2;
+  }
+
+  .fotoEton {
+    width: 90%;
+    padding-bottom: 55%;
+    margin-left: -39%;
+    background-position: center 70%;
+  }
+
+  .textJourney {
+    width: 80%;
+    text-align: justify;
+    margin: 10% 0;
+    order: 1;
+  }
+
+  .work,
+  .books,
+  .map,
+  .contact {
+    margin: 10% 0;
+  }
+  .suscribe {
+    margin: 10% 5%;
+  }
+
+  .projects {
+    flex-flow: column nowrap;
+  }
+
+  .projects .foto {
+    width: 100%;
+  }
+
+  .projects .text {
+    width: 100%;
+    padding: 0 10%;
+  }
+
+  .projects .dosText {
+    order: 4;
+  }
+
+  .projects .dosFoto {
+    order: 3;
+  }
+
+  .textFarm {
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+  }
+  video {
+    width: 100%;
+    box-shadow: none;
+    margin: 0;
+    margin-top: 10%;
+  }
+
+  .textFarm h1 {
+    background-color: #241109;
+    z-index: 999999;
+    position: absolute;
+    width: 60%;
+    top: 5%;
+    right: 20%;
+  }
+}
